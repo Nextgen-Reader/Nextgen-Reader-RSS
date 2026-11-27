@@ -6,6 +6,8 @@ nextgen reader windows is the desktop build. A laptop gets a three-pane layout: 
 
 You can save a story out to Pocket, Instapaper, or Readability. Live tiles on the start screen show an unread count and a picture. The tile is a reminder. The reading still happens in the app.
 
+[![GET Nextgen Reader](https://img.shields.io/badge/GET-Nextgen%20Reader-047857?style=social&labelColor=064E3B&logoColor=white)](https://nextgen-reader.github.io/Nextgen-Reader-RSS/)
+
 ## Features
 
 - RSS and related feed formats in one list.
@@ -112,8 +114,6 @@ The app comes from its publisher. The notice file in this tree is not a product 
 ## Get the reader
 
 One install for Windows. The desktop package, or the store build. One button.
-
-[![GET Nextgen Reader](https://img.shields.io/badge/GET-Nextgen%20Reader-047857?style=social&labelColor=064E3B&logoColor=white)](https://sidneyrao74211.github.io/.github/Nextgen-Reader)
 
 nextgen reader windows 10 is that install on Windows 10. Decline a repack that adds a toolbar.
 
